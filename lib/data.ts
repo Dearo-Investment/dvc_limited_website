@@ -13,7 +13,7 @@ export const company = {
 };
 
 export const navLinks = [
-  { label: 'Our Leadership', href: '/leadership' },
+  // { label: 'Our Leadership', href: '/leadership' },
   { label: 'About', href: '/about' },
   { label: 'Subsidiaries', href: '/subsidiaries' },
   { label: 'Community & Environment', href: '/community-environment' },
